@@ -87,7 +87,7 @@ OAuth tokens are read from Claude's config (`~/.claude/.credentials.json`). Use 
 
 ## MCP Email Server
 
-`services/mcp-email/` is an OAuth-protected MCP server that sends emails via the FastMail JMAP API. It demonstrates both the security surface and the defenses available to MCP server authors.
+`services/mcp-email/` is an OAuth-protected MCP server that sends emails via the FastMail JMAP API. It demonstrates both the security surface and the defenses available to MCP server authors. The code is taken from [brooksmcmillin/taskmanager](https://github.com/brooksmcmillin/taskmanager/) — see that repo for details on plugging it into a full OAuth environment.
 
 ### Tools
 
