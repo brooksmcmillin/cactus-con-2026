@@ -1,0 +1,13 @@
+[project]
+name = "cactus-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.77.1",
+    "httpx>=0.28.1",
+    "mcp>=1.26.0",
+    "openai>=2.16.0",
+    "python-dotenv>=1.2.1",
+]
